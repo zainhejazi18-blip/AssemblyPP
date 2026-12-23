@@ -1,4 +1,4 @@
-# Assembly++ (`assemblypp.inc`)
+# Assembly++
 
 A 16-bit Real Mode macro language for **NASM** and **QEMU** that lets you build bootable operating systems with clean, readable commands instead of raw BIOS numbers and hex codes.
 
